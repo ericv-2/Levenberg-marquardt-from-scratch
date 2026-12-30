@@ -51,7 +51,7 @@ Changes: the one-minute prices were reduced to the last price of each day (UTC),
 
 ## Use of AI
 
-Claude was used as a tutor, to draft the text of the report from my notes and results, to suggest two of the proofs, and to write the parts of the code marked in the scripts.
+Claude was used as a tutor, to check the text of the report from my notes and results, to suggest two of the proofs, and to write the parts of the code marked in the scripts.
 
 ## Author
 
