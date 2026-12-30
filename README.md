@@ -45,11 +45,13 @@ Some "singular matrix" errors are printed on purpose: they show where Gauss–Ne
 
 ## Data
 
-`btc_daily.csv` contains daily closing prices from January 2020 to December 2026. It was reduced from the one-minute prices in [Bitcoin Historical Data](https://www.kaggle.com/datasets/mczielinski/bitcoin-historical-data) (Kaggle, mczielinski). The code used is commented at the top of `Experiment3.R`.
+`btc_daily.csv` contains daily closing prices from January 2020 to December 2026. It is adapted from [Bitcoin Historical Data](https://www.kaggle.com/datasets/mczielinski/bitcoin-historical-data) by Zielak (Kaggle), licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+Changes: the one-minute prices were reduced to the last price of each day (UTC), from 2020 onwards. The code used is commented at the top of `Experiment3.R`. `btc_daily.csv` is shared under the same license, CC BY-SA 4.0.
 
 ## Use of AI
 
-Claude was used as a tutor, to check the text of the report from my notes and results, to suggest two of the proofs, and to write the parts of the code marked in the scripts.
+Claude was used as a tutor, to draft the text of the report from my notes and results, to suggest two of the proofs, and to write the parts of the code marked in the scripts.
 
 ## Author
 
